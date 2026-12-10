@@ -2,7 +2,7 @@
 namespace-identifier: srcless-caip2
 title: SourceLess Network - Blockchain ID Specification
 author: ["SourceLess team (@alexccoin)"]
-discussions-to: <OWNER: URL of this pull request once opened, or a GitHub discussion>
+discussions-to: https://github.com/ChainAgnostic/namespaces/pull/243
 status: Draft
 type: Standard
 created: 2026-12-10

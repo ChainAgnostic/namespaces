@@ -2,7 +2,7 @@
 namespace-identifier: srcless
 title: SourceLess Network (SourceLess Asgard)
 author: ["SourceLess team (@alexccoin)"]
-discussions-to: <OWNER: URL of this pull request once opened, or a GitHub discussion>
+discussions-to: https://github.com/ChainAgnostic/namespaces/pull/243
 status: Draft
 type: Informational
 created: 2026-12-10
