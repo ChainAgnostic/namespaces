@@ -2,7 +2,7 @@
 namespace-identifier: nano
 title: Nano Ecosystem
 author: dhyabi2 (@dhyabi2)
-discussions-to: https://github.com/ChainAgnostic/namespaces/pulls?q=is%3Apr+nano
+discussions-to: https://github.com/ChainAgnostic/namespaces/pull/244
 status: Draft
 type: Informational
 created: 2026-12-22

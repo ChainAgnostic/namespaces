@@ -2,7 +2,7 @@
 namespace-identifier: nano-caip2
 title: Nano Namespace - Chains
 author: dhyabi2 (@dhyabi2)
-discussions-to: https://github.com/ChainAgnostic/namespaces/pulls?q=is%3Apr+nano
+discussions-to: https://github.com/ChainAgnostic/namespaces/pull/244
 status: Draft
 type: Standard
 created: 2026-12-22
