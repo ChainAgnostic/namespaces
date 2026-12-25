@@ -84,29 +84,35 @@ Valid:
 
 ```text
 # Genesis account on the main network
-nano:live:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
+nano:mainnet:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 
 # Burn account (public key of all zeros) on the main network
-nano:live:1111111111111111111111111111111111111111111111111111hifc8npp
+nano:mainnet:1111111111111111111111111111111111111111111111111111hifc8npp
 
 # Genesis account of the public beta network
-nano:beta:1betag7az9wk6rbis38s1d35hdsycz1bi95xg4g4j148p6afjk7embcurda4
+nano:betanet:1betag7az9wk6rbis38s1d35hdsycz1bi95xg4g4j148p6afjk7embcurda4
+
+# Default genesis account of the test network
+nano:testnet:1jg8zygjg3pp5w644emqcbmjqpnzmubfni3kfe1s8pooeuxsw49fdq1mco9j
 ```
 
 Invalid:
 
 ```text
 # Native prefix retained inside account_address
-nano:live:nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
+nano:mainnet:nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 
 # Last character changed: the pattern matches but the checksum does not
-nano:live:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr1
+nano:mainnet:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr1
 
 # Upper case is not the canonical form
-nano:live:3T6K35GI95XU6TERGT6P69CK76OGMITSA8MNIJTPXM9FKCM736XTONCUOHR3
+nano:mainnet:3T6K35GI95XU6TERGT6P69CK76OGMITSA8MNIJTPXM9FKCM736XTONCUOHR3
 
 # Unregistered CAIP-2 reference
 nano:dev:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
+
+# Internal node network name instead of the registered reference
+nano:live:3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 ```
 
 ## References

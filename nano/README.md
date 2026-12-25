@@ -33,7 +33,7 @@ Amounts are integers in "raw": 1 XNO is 10^30 raw.
 ## Syntax
 
 The namespace `nano` refers to the Nano protocol as implemented by the reference node, [nano-node][], and by compatible implementations.
-The registered networks are the main network (`live`) and the public beta network (`beta`); see the [CAIP-2 profile][].
+The registered networks are `mainnet`, `betanet` and `testnet`; see the [CAIP-2 profile][].
 
 ## Governance
 
@@ -41,7 +41,7 @@ Nano has no on-chain governance and no protocol treasury.
 The protocol is specified by the reference implementation and the [Living Whitepaper][], both developed in the open by the Nano Foundation and other contributors in the [nanocurrency GitHub organization][].
 Protocol changes take effect when node operators, and in particular representatives holding voting weight, upgrade to a release that contains them.
 
-This namespace profile documents identifiers already used by Nano nodes and wallets: the network names that `nano_node --network` accepts and that the `version` RPC returns, and the `nano_` account encoding.
+This namespace profile documents identifiers already used by Nano nodes, wallets and integrations: the `mainnet`, `betanet` and `testnet` network names (mapped from the names the `version` RPC returns), and the `nano_` account encoding.
 Changes to this profile are reviewed through the CASA namespace process and should be informed by Nano community discussion and implementation evidence.
 
 ## References
